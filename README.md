@@ -4,10 +4,10 @@
 Powered by the **Nevres Nesting NFP Engine** (Part-in-Hole, Multi-Sheet, Remnant Optimization & Geometry Cleanup).
 
 ## Download Free Trial
-👉 **[Download v1.0.1 Installer (ZIP)](https://github.com/Deba0610/NevresNesting-MultiCAD/releases/latest)**
+👉 **[Download v1.0.2 Installer (ZIP)](https://github.com/Deba0610/NevresNesting-MultiCAD/releases/latest)**
 
 ## Installation
-1. Download and extract **`NevresNesting_MultiCAD_v1.0.1.zip`**.
+1. Download and extract **`NevresNesting_MultiCAD_v1.0.2.zip`**.
 2. Run **`NevresNesting_MultiCAD_Setup.exe`**.
 3. Select **ZWCAD** and/or **BricsCAD** during setup.
 4. Launch your CAD software — the **Nevres Nesting** panel/tab will appear automatically on the Ribbon.
